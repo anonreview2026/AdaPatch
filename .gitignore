@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+*.egg-info/
+
+# Run artifacts
+storage/
+logs/
+configs/
+wandb/
+*.log
+*.pth
+datasets/tsdm/logs/
+datasets/tsdm/models/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
